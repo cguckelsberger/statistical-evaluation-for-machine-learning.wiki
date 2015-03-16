@@ -1,4 +1,3 @@
-# Setup
 STATS-ML uses R to perform statistical testing. R and the R bridge dynamic libraries are not included in the package and have to be installed separately for your operating system. Please make sure that all components are built for the same architecture (x64 or x86).
 
 # Windows
